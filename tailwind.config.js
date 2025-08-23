@@ -8,7 +8,8 @@ module.exports = {
         'slice': 'url(../img/slice.jpg)',
         'pattern': 'url(../img/pattern.jpg)',
         'map': 'url(../img/map.jpeg)',
-        'footer': 'url(../img/footer.jpg)'
+        'footer': 'url(../img/footer.jpg)',
+        'landing': 'url(../img/pizza-landing.png)'
       },
       boxShadow: {
         'regular': "inset 0 65px 40px rgba(0, 0, 0, 0.799)",
@@ -29,7 +30,8 @@ module.exports = {
         'baloo': 'baloo',
       },
       screens: {
-        'mobile': '888px'
+        'mobile': '888px',
+        'large-desktop': '1281px'
       }
     }
   },

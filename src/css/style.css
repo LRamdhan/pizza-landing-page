@@ -13,24 +13,12 @@
   left: 0px;
 }
 
-.top-0 {
-  top: 0px;
-}
-
-.left-0 {
-  left: 0px;
-}
-
 .-bottom-24 {
   bottom: -6rem;
 }
 
 .left-8 {
   left: 2rem;
-}
-
-.z-0 {
-  z-index: 0;
 }
 
 .z-10 {
@@ -54,6 +42,11 @@
 .my-5 {
   margin-top: 1.25rem;
   margin-bottom: 1.25rem;
+}
+
+.mx-3 {
+  margin-left: 0.75rem;
+  margin-right: 0.75rem;
 }
 
 .mx-11 {
@@ -95,10 +88,6 @@
 
 .hidden {
   display: none;
-}
-
-.h-screen {
-  height: 100vh;
 }
 
 .h-14 {
@@ -146,12 +135,12 @@
   height: 1.75rem;
 }
 
-.w-full {
-  width: 100%;
+.min-h-screen {
+  min-height: 100vh;
 }
 
-.w-\[3100px\] {
-  width: 3100px;
+.w-full {
+  width: 100%;
 }
 
 .w-36 {
@@ -223,6 +212,14 @@
   width: 8rem;
 }
 
+.max-w-\[1104px\] {
+  max-width: 1104px;
+}
+
+.max-w-\[600px\] {
+  max-width: 600px;
+}
+
 .max-w-\[1000px\] {
   max-width: 1000px;
 }
@@ -231,23 +228,8 @@
   flex-grow: 1;
 }
 
-.-translate-x-\[725px\] {
-  --tw-translate-x: -725px;
-  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
-}
-
-.-translate-y-\[625px\] {
-  --tw-translate-y: -625px;
-  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
-}
-
 .translate-x-1\/2 {
   --tw-translate-x: 50%;
-  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
-}
-
-.rotate-\[120deg\] {
-  --tw-rotate: 120deg;
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 
@@ -267,12 +249,12 @@
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 
-.transform {
-  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
-}
-
 .cursor-pointer {
   cursor: pointer;
+}
+
+.flex-row {
+  flex-direction: row;
 }
 
 .flex-col {
@@ -405,6 +387,11 @@
   border-color: rgb(255 255 255 / var(--tw-border-opacity));
 }
 
+.bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity));
+}
+
 .bg-black\/50 {
   background-color: rgb(0 0 0 / 0.5);
 }
@@ -414,16 +401,6 @@
   background-color: rgb(248 162 47 / var(--tw-bg-opacity));
 }
 
-.bg-white {
-  --tw-bg-opacity: 1;
-  background-color: rgb(255 255 255 / var(--tw-bg-opacity));
-}
-
-.bg-sky-300 {
-  --tw-bg-opacity: 1;
-  background-color: rgb(125 211 252 / var(--tw-bg-opacity));
-}
-
 .bg-acsen\/90 {
   background-color: rgb(248 162 47 / 0.9);
 }
@@ -431,10 +408,6 @@
 .bg-footer {
   --tw-bg-opacity: 1;
   background-color: rgb(181 181 181 / var(--tw-bg-opacity));
-}
-
-.bg-primary {
-  background-image: url(../img/regular-pizza.jpg);
 }
 
 .bg-slice {
@@ -459,10 +432,6 @@
 
 .bg-\[length\:400px_300px\] {
   background-size: 400px 300px;
-}
-
-.bg-contain {
-  background-size: contain;
 }
 
 .bg-fixed {
@@ -497,14 +466,14 @@
   padding: 1.5rem;
 }
 
-.px-20 {
-  padding-left: 5rem;
-  padding-right: 5rem;
-}
-
 .py-6 {
   padding-top: 1.5rem;
   padding-bottom: 1.5rem;
+}
+
+.px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
 }
 
 .py-2 {
@@ -545,6 +514,14 @@
 .px-11 {
   padding-left: 2.75rem;
   padding-right: 2.75rem;
+}
+
+.pt-12 {
+  padding-top: 3rem;
+}
+
+.pb-14 {
+  padding-bottom: 3.5rem;
 }
 
 .pt-9 {
@@ -684,12 +661,6 @@
 
 .bg-blend-darken {
   background-blend-mode: darken;
-}
-
-.shadow-regular {
-  --tw-shadow: inset 0 65px 40px rgba(0, 0, 0, 0.799);
-  --tw-shadow-colored: inset 0 65px 40px var(--tw-shadow-color);
-  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 
 .shadow-slice {
@@ -1270,13 +1241,6 @@ video {
   outline-offset: 2px;
 }
 
-@media (max-width: 1050px) {
-  .max-\[1050px\]\:text-sc-text {
-    --tw-text-opacity: 1;
-    color: rgb(145 145 145 / var(--tw-text-opacity));
-  }
-}
-
 @media not all and (min-width: 1024px) {
   .max-lg\:mx-auto {
     margin-left: auto;
@@ -1297,8 +1261,9 @@ video {
 }
 
 @media not all and (min-width: 888px) {
-  .max-mobile\:invisible {
-    visibility: hidden;
+  .max-mobile\:mx-auto {
+    margin-left: auto;
+    margin-right: auto;
   }
 
   .max-mobile\:mr-10 {
@@ -1313,8 +1278,8 @@ video {
     width: 100%;
   }
 
-  .max-mobile\:items-center {
-    align-items: center;
+  .max-mobile\:flex-col {
+    flex-direction: column;
   }
 
   .max-mobile\:justify-center {
@@ -1325,6 +1290,10 @@ video {
     --tw-space-y-reverse: 0;
     margin-top: calc(2rem * calc(1 - var(--tw-space-y-reverse)));
     margin-bottom: calc(2rem * var(--tw-space-y-reverse));
+  }
+
+  .max-mobile\:bg-primary {
+    background-image: url(../img/regular-pizza.jpg);
   }
 
   .max-mobile\:bg-fixed {
@@ -1351,6 +1320,11 @@ video {
     padding-right: 2rem;
   }
 
+  .max-mobile\:py-11 {
+    padding-top: 2.75rem;
+    padding-bottom: 2.75rem;
+  }
+
   .max-mobile\:pr-10 {
     padding-right: 2.5rem;
   }
@@ -1363,39 +1337,15 @@ video {
     --tw-text-opacity: 1;
     color: rgb(255 255 255 / var(--tw-text-opacity));
   }
-
-  .max-mobile\:shadow-none {
-    --tw-shadow: 0 0 #0000;
-    --tw-shadow-colored: 0 0 #0000;
-    box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
-  }
 }
 
 @media not all and (min-width: 768px) {
-  .max-md\:hidden {
-    display: none;
-  }
-
-  .max-md\:h-auto {
-    height: auto;
-  }
-
   .max-md\:w-full {
     width: 100%;
   }
 
   .max-md\:bg-none {
     background-image: none;
-  }
-
-  .max-md\:px-11 {
-    padding-left: 2.75rem;
-    padding-right: 2.75rem;
-  }
-
-  .max-md\:py-11 {
-    padding-top: 2.75rem;
-    padding-bottom: 2.75rem;
   }
 
   .max-md\:py-10 {
@@ -1443,15 +1393,22 @@ video {
   }
 }
 
-@media (min-width: 768px) {
-  .md\:h-screen {
-    height: 100vh;
-  }
-}
-
 @media (min-width: 888px) {
   .mobile\:invisible {
     visibility: hidden;
+  }
+
+  .mobile\:mx-auto {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .mobile\:mt-14 {
+    margin-top: 3.5rem;
+  }
+
+  .mobile\:mt-16 {
+    margin-top: 4rem;
   }
 
   .mobile\:inline {
@@ -1460,5 +1417,24 @@ video {
 
   .mobile\:hidden {
     display: none;
+  }
+
+  .mobile\:max-w-\[1080px\] {
+    max-width: 1080px;
+  }
+}
+
+@media (min-width: 1281px) {
+  .large-desktop\:mx-auto {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .large-desktop\:w-\[1080px\] {
+    width: 1080px;
+  }
+
+  .large-desktop\:w-\[90\%\] {
+    width: 90%;
   }
 }
